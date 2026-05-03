@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact | Ukenda Moulden Music</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Special+Elite&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <canvas id="starfield" aria-hidden="true"></canvas>
+
+    <main class="page-content">
+        <header class="site-header">
+            <p class="site-title">ukenda moulden music</p>
+            <p class="site-tagline">composer • violinist • audio engineer</p>
+        </header>
+        <nav class="site-menu" aria-label="Main menu">
+            <a href="index.html">Home</a>
+            <a href="music.html">Music</a>
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <a class="active" href="contact.html">Contact</a>
+        </nav>
+
+        <section class="hero">
+            <h1>Contact</h1>
+            <p>Keep your booking, business, and social links in one place here.</p>
+        </section>
+
+        <section class="section-card">
+            <h2>Reach Out</h2>
+            <p>Use the form below for booking, collaboration, or general inquiries.</p>
+            <form class="contact-form" action="https://formspree.io/f/mlgzejyv" method="POST">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" required>
+
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="6" required></textarea>
+
+                <button type="submit">Send</button>
+            </form>
+        </section>
+
+        <section class="section-card">
+            <h2>Socials</h2>
+            <p>Find the music and follow updates here.</p>
+            <p><a href="https://ukendamoulden.bandcamp.com/" target="_blank" rel="noreferrer">Bandcamp</a></p>
+            <p><a href="https://www.instagram.com/ukenda.wav/" target="_blank" rel="noreferrer">Instagram</a></p>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
